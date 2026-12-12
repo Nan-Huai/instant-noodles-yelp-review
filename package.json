@@ -1,0 +1,1 @@
+{"description":"One pack of instant noodles reviews its owner's 2am life choices in a single Yelp-style line.","engines":{"node":">=22.18"},"license":"MIT","name":"noodles-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
